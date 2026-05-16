@@ -1,0 +1,17 @@
+{
+  "name": "rag-cli",
+  "version": "1.0.0",
+  "description": "RAG CLI — Local semantic search for Claude Code projects",
+  "type": "module",
+  "bin": {
+    "rag": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
